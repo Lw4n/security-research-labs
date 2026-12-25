@@ -1,4 +1,4 @@
-﻿==================================================
+==================================================
  ENCRYPTION RECOVERY REGISTRY
 ==================================================
 
@@ -7,13 +7,16 @@ Classification: INTERNAL
 Status: PARTIALLY RECOVERED
 Source: LEGACY BACKUP
 Date: 2026-12-28
+Checksum: 8f94e43c92a1b04d7c118204f9a3e21b
 
 [2026-12-28 09:11:02] Registry loaded
 [2026-12-28 09:11:05] Encryption records detected
 [2026-12-28 09:12:18] Key metadata partially recovered
 [2026-12-28 09:14:44] Several entries unavailable
+[2026-12-28 09:15:10] Attempting heuristic block alignment
 [2026-12-28 09:16:02] Legacy registry imported
 [2026-12-28 09:17:09] Recovery index generated
+[2026-12-28 09:17:45] Integrity verification skipped (missing salt)
 [2026-12-28 09:18:32] Registry archived
 
 ==================================================
@@ -21,8 +24,9 @@ Date: 2026-12-28
 ==================================================
 
 Record: OLD-KEY-076
-Algorithm: UNKNOWN
+Algorithm: UNKNOWN (Probable AES-256)
 Format: ENCODED
+Entropy Score: 7.82
 Status: UNVERIFIED
 
 ==================================================

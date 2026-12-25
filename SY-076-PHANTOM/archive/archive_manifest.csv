@@ -1,0 +1,6 @@
+﻿record_id,filename,category,year,status
+ARC-001,backup_registry.dat,Backup,2026,Archived
+ARC-002,service_map.old,Infrastructure,2026,Archived
+ARC-003,system_index.bak,Metadata,2026,Archived
+ARC-004,recovery_notes.txt,Documentation,2026,Archived
+ARC-005,session_history.log,Session,2026,Archived

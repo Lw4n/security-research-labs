@@ -1,0 +1,6 @@
+﻿asset_id,hostname,role,status,last_review
+SYS-014,storage-node-01,Storage,Recovered,2026-12-08
+SYS-021,backup-node-02,Backup,Operational,2026-12-09
+SYS-034,infra-node-03,Infrastructure,Archived,2026-12-10
+SYS-042,monitor-node-01,Monitoring,Operational,2026-12-11
+SYS-057,archive-node-02,Archive,Recovered,2026-12-14

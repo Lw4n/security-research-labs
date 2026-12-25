@@ -1,0 +1,33 @@
+﻿==================================================
+ ENCRYPTION RECOVERY REGISTRY
+==================================================
+
+Registry ID: REG-076
+Classification: INTERNAL
+Status: PARTIALLY RECOVERED
+Source: LEGACY BACKUP
+Date: 2026-12-28
+
+[2026-12-28 09:11:02] Registry loaded
+[2026-12-28 09:11:05] Encryption records detected
+[2026-12-28 09:12:18] Key metadata partially recovered
+[2026-12-28 09:14:44] Several entries unavailable
+[2026-12-28 09:16:02] Legacy registry imported
+[2026-12-28 09:17:09] Recovery index generated
+[2026-12-28 09:18:32] Registry archived
+
+==================================================
+ LEGACY KEY RECORD
+==================================================
+
+Record: OLD-KEY-076
+Algorithm: UNKNOWN
+Format: ENCODED
+Status: UNVERIFIED
+
+unblock KEY==
+ZGNLNW1DQmI2dkxIakVoeUZQeHBGM0hSMGtYWUkzNzNtTWVXYjBBUQ==
+
+==================================================
+ END OF REGISTRY
+==================================================

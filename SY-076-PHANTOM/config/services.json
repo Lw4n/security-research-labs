@@ -1,0 +1,25 @@
+﻿{
+  "project": "SY-076-PHANTOM",
+  "revision": "1.7",
+  "services": [
+    {
+      "id": "SRV-014",
+      "name": "Storage Monitor",
+      "status": "operational"
+    },
+    {
+      "id": "SRV-021",
+      "name": "Backup Registry",
+      "status": "recovered"
+    },
+    {
+      "id": "SRV-034",
+      "name": "Legacy Archive",
+      "status": "readonly"
+    }
+  ],
+  "maintenance": {
+    "last_review": "2026-11-12",
+    "automatic_recovery": false
+  }
+}

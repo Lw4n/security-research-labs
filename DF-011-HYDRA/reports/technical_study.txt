@@ -1,0 +1,56 @@
+TECHNICAL STUDY - QT-029
+
+Author: Marcos Valverde Salas Department: Web Development Date: 2026-04-16 Reference: STUDY-029-A
+
+Objective: Review archived web application metadata and identify inconsistencies.
+
+The study examined historical application records. Several metadata fields contained incomplete references. The DNS inventory was compared against archived logs. No unexpected domain relationships were confirmed. Two sample strings were identified for further analysis. The encoding format was identified as Base64. A preliminary comparison produced no useful result. Additional documentation was requested.
+
+Conclusion: No confirmed security issue was identified.
+
+Status: INCOMPLETE Classification: FICTIONAL CTF TRAINING DATA
+
+====================================================
+XOR EXPERIMENT - LAB-02
+Researcher: Marcos Valverde Salas
+Reference: XOR-029
+Date: 2026-04-16
+====================================================
+
+[10:14:01] INFO First Base64 string loaded.
+[10:14:04] INFO Second Base64 string loaded.
+
+STRING_A:
+U1lTVEVNX0xPQ19GSVhUVVJF
+
+STRING_B:
+RkxBR19SRUNPVkVSWV9QRU5ESU5H
+
+[10:15:12] INFO Base64 decoding completed.
+[10:15:19] INFO XOR comparison initialized.
+[10:15:24] WARN Different input lengths detected.
+[10:16:02] INFO Initial XOR attempt completed.
+[10:16:03] RESULT No valid flag identified.
+
+[10:18:41] INFO Alternative comparison attempted.
+[10:18:44] WARN Output contains unreadable characters.
+[10:19:12] INFO Result saved for manual inspection.
+
+[10:22:09] INFO Encoding assumptions reviewed.
+[10:23:17] WARN Expected flag format not detected.
+[10:25:31] INFO Additional analysis postponed.
+
+====================================================
+FINAL RESULT
+
+Base64 decoding: COMPLETED
+XOR experiment: INCONCLUSIVE
+Flag recovered: NO
+Research status: PENDING
+
+NOTE:
+The researcher suspects that the two strings may not
+share the same alignment or transformation parameters.
+
+No valid flag was recovered during this session.
+====================================================

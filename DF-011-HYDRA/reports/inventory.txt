@@ -1,0 +1,71 @@
+============================================================
+LABORATORY SAMPLE INVENTORY
+Department: Security
+Location: LAB-02
+Review date: 2026-12-17
+============================================================
+
+ITEM 001
+Reference: TRAINING-SAMPLE-011
+Description: Basic text fixture
+Format: TXT
+Owner: Lucía Ferrer Cano
+Result: Harmless
+
+ITEM 002
+Reference: TRAINING-SAMPLE-012
+Description: Legacy text artifact
+Format: TXT
+Owner: Daniel Roca Iniesta
+Result: Harmless placeholder
+
+ITEM 003
+Reference: TRAINING-SAMPLE-013
+Description: Metadata demonstration
+Format: TXT
+Owner: Marcos Valverde Salas
+Result: Documentation only
+
+ITEM 004
+Reference: TRAINING-SAMPLE-014
+Description: Simulated event record
+Format: LOG
+Owner: Infrastructure Team
+Result: Non-executable
+
+ITEM 005
+Reference: TRAINING-SAMPLE-015
+Description: Historical inventory
+Format: CSV
+Owner: Security Team
+Result: No issues identified
+
+ITEM 006
+Reference: TRAINING-SAMPLE-016
+Description: Archived analysis document
+Format: TXT
+Owner: Operations Team
+Result: Reviewed
+
+ITEM 007
+Reference: TRAINING-SAMPLE-017
+Description: General reference material
+Format: TXT
+Owner: Communications Team
+Result: Harmless
+
+============================================================
+INVENTORY SUMMARY
+
+Total registered items: 7
+Text files: 4
+CSV files: 1
+Log files: 1
+Metadata fixtures: 1
+
+Executable content: NONE
+Binary content: NONE
+Macro content: NONE
+
+Final inventory status: COMPLETE
+============================================================

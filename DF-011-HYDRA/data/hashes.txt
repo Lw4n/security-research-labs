@@ -1,0 +1,42 @@
+text
+============================================================
+TRAINING SAMPLE REGISTRY
+Classification: FICTIONAL CTF TRAINING DATA
+Registry: SAMPLE-ARCHIVE-2026
+============================================================
+
+TRAINING-SAMPLE-011  a3b19c0e8d7f6a5b4c3d2e1f00112233445566778899aabbccddeeff00112233
+TRAINING-SAMPLE-012  5d41402abc4b2a76b9719d911017c59200000000000000000000000000000000
+TRAINING-SAMPLE-013  7f3a91c2d8e4056b1a9c3e7f002244668899aabbccddeeff1122334455667788
+TRAINING-SAMPLE-014  9c2d4e6f8a0b1c3d5e7f90112233445566778899aabbccddeeff001122334455
+
+TRAINING-SAMPLE-011
+Type: Plain text fixture
+Coordinator: Lucía Ferrer Cano
+Status: Reviewed
+Classification: Harmless
+
+TRAINING-SAMPLE-012
+Type: Legacy text artifact
+Coordinator: Daniel Roca Iniesta
+Status: Pending review
+Classification: Harmless placeholder
+
+TRAINING-SAMPLE-013
+Type: Metadata fixture
+Coordinator: Marcos Valverde Salas
+Status: Archived
+Classification: Documentation only
+
+TRAINING-SAMPLE-014
+Type: Log simulation
+Coordinator: Infrastructure Team
+Status: Reviewed
+Classification: Non-executable
+
+============================================================
+Registry entries: 4
+Executable samples: 0
+Binary samples: 0
+Macro-enabled documents: 0
+============================================================

@@ -1,0 +1,8 @@
+sample_id,filename,type,coordinator,created,status,classification
+TRAINING-SAMPLE-011,fixture_011.txt,text,Lucia Ferrer Cano,2026-02-08,reviewed,harmless
+TRAINING-SAMPLE-012,legacy_012.txt,text,Daniel Roca Iniesta,2026-03-12,pending,harmless
+TRAINING-SAMPLE-013,metadata_013.txt,metadata,Marcos Valverde Salas,2026-04-03,archived,documentation
+TRAINING-SAMPLE-014,simulation_014.log,log,Infrastructure Team,2026-05-17,reviewed,non-executable
+TRAINING-SAMPLE-015,inventory_015.csv,csv,Security Team,2026-06-02,reviewed,documentation
+TRAINING-SAMPLE-016,report_016.txt,text,Operations Team,2026-12-17,archived,harmless
+TRAINING-SAMPLE-017,reference_017.txt,text,Communications Team,2026-12-17,reviewed,documentation

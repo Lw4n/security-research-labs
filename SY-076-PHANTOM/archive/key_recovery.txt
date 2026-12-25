@@ -25,9 +25,6 @@ Algorithm: UNKNOWN
 Format: ENCODED
 Status: UNVERIFIED
 
-unblock KEY==
-ZGNLNW1DQmI2dkxIakVoeUZQeHBGM0hSMGtYWUkzNzNtTWVXYjBBUQ==
-
 ==================================================
  END OF REGISTRY
 ==================================================

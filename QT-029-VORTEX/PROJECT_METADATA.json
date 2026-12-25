@@ -1,0 +1,10 @@
+{
+  "title": "Vortex Web Audit",
+  "id": "QT-029",
+  "maintainer": "Marcos Valverde Salas",
+  "handle": "mvalverde-dev",
+  "department": "Web Development",
+  "status": "Archived",
+  "desc": "Accessibility and performance audit of demonstration websites. Marcos Valverde contributed to the analysis, but this is not the repository associated with the incident.",
+  "data_classification": "Fictional CTF training data"
+}

@@ -1,0 +1,9 @@
+ENCODING EXAMPLES
+
+Example A (Base64): REVDS1k6IE5vIHJlbGF0aW9uIHdpdGggU3VndXMgaW5jaWRlbnQ=
+Decoded note: DECK-Y: No relation with Sugus incident
+
+Example B (hex): 746573742d64617461
+Decoded note: test-data
+
+NOT CREDENTIALS

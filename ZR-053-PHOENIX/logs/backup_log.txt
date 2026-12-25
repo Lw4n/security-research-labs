@@ -1,0 +1,6 @@
+BACKUP JOB HISTORY
+2026-05-16 23:00Z  sugus-catalogue-test  COMPLETE  checksum=sha256:4f0e2d9a
+2026-05-17 02:00Z  intranet-stage         COMPLETE  checksum=sha256:8bc1a40f
+2026-05-17 06:00Z  sugus-catalogue-test  VERIFY    checksum=sha256:4f0e2d9a
+
+All names refer to fictional training environments.

@@ -1,0 +1,5 @@
+Ticket: OPS-240517-22
+Requested by: Marcos Valdivia Ortuño
+Window: 2026-05-17 06:00-06:30 UTC
+Purpose: scheduled restore rehearsal
+Outcome: completed; no production impact.

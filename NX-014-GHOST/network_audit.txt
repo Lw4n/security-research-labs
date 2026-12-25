@@ -1,0 +1,10 @@
+NETWORK AUDIT / INTERNAL TRAINING DATA
+Run: NET-2026-0517-A
+Owner: Marcos Valdivia
+
+2026-05-17 08:04:11  host=mon-02  src=192.0.2.44  event=heartbeat
+2026-05-17 08:04:17  host=mon-02  src=198.51.100.27  event=dns-check
+2026-05-17 08:05:02  host=mon-03  src=203.0.113.18  event=scheduled-probe
+
+Note: All IP addresses belong to ranges reserved for documentation.
+No interactive session or change in web content was observed.

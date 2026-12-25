@@ -1,0 +1,52 @@
+============================================================
+KEYBOARD ACTIVITY MONITOR - LAB ENVIRONMENT
+Session ID: LAB-KM-2026-041
+Host: WS-029
+Status: ARCHIVED
+Classification: FICTIONAL CTF DATA
+============================================================
+
+[2026-03-04 08:14:02] INFO  Monitor service initialized
+[2026-03-04 08:14:03] INFO  Input device detected: HID-001
+[2026-03-04 08:14:04] INFO  Keyboard layout detected: ES
+[2026-03-04 08:14:09] DEBUG Input event counter initialized
+[2026-03-04 08:15:21] INFO  Application focus changed: browser
+[2026-03-04 08:15:24] DEBUG Input activity detected (metadata only)
+[2026-03-04 08:15:29] INFO  Event counter: 14
+[2026-03-04 08:16:02] DEBUG Input activity detected (metadata only)
+[2026-03-04 08:16:03] INFO  Application focus changed: terminal
+[2026-03-04 08:16:45] WARN  Unexpected input activity frequency
+[2026-03-04 08:16:47] INFO  Threshold evaluation: NORMAL
+[2026-03-04 08:17:12] DEBUG Input activity detected (metadata only)
+[2026-03-04 08:18:01] INFO  Application focus changed: text-editor
+[2026-03-04 08:18:44] INFO  Event counter: 83
+[2026-03-04 08:19:10] WARN  Monitoring threshold exceeded
+[2026-03-04 08:19:11] INFO  Diagnostic flag: KEYBOARD_ACTIVITY
+[2026-03-04 08:19:15] DEBUG No character content recorded
+[2026-03-04 08:19:20] INFO  Local diagnostic completed
+[2026-03-04 08:20:01] INFO  Application focus changed: browser
+[2026-03-04 08:20:18] DEBUG Input activity detected (metadata only)
+[2026-03-04 08:21:33] INFO  Event counter: 112
+[2026-03-04 08:22:05] INFO  Monitor service idle
+
+[2026-04-12 10:02:11] INFO  Monitor service initialized
+[2026-04-12 10:02:13] INFO  Input device detected: HID-001
+[2026-04-12 10:04:33] DEBUG Input activity detected (metadata only)
+[2026-04-12 10:04:35] WARN  Unusual activity frequency
+[2026-04-12 10:04:39] INFO  Threshold evaluation: NORMAL
+[2026-04-12 10:05:12] INFO  Application focus changed: browser
+[2026-04-12 10:06:01] DEBUG Input activity detected (metadata only)
+[2026-04-12 10:06:45] INFO  Event counter: 47
+[2026-04-12 10:07:02] INFO  No character content recorded
+[2026-04-12 10:08:17] INFO  Monitoring session completed
+
+============================================================
+FINAL ANALYSIS
+============================================================
+Keyboard activity: DETECTED
+Character capture: NONE
+Credential extraction: NOT OBSERVED
+External transmission: NOT OBSERVED
+Persistence evidence: NOT OBSERVED
+Assessment: INCONCLUSIVE
+============================================================

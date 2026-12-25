@@ -1,0 +1,22 @@
+==================================================
+DNS RESOLUTION LOG
+Environment: LAB-02
+Date: 2026-05-17
+==================================================
+
+08:04:11 A     vanguard-sys.com       192.0.2.10
+08:04:17 A     nexus-solutions.io     192.0.2.11
+08:05:02 AAAA  vanguard-sys.com       NO_RECORD
+08:05:18 MX    nexus-solutions.io     NO_RECORD
+08:06:01 TXT   vanguard-sys.com       NO_RECORD
+08:07:33 A     lab-gateway.local      192.0.2.1
+08:08:14 PTR   192.0.2.10             vanguard-sys.com
+08:09:22 PTR   192.0.2.11             nexus-solutions.io
+08:10:41 A     monitoring.lab         192.0.2.12
+
+==================================================
+Queries: 9
+Resolution errors: 3
+Unexpected records: 0
+Assessment: NORMAL LAB ACTIVITY
+==================================================

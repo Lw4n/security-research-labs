@@ -19,4 +19,5 @@ ART-016,classification,FICTIONAL-CTF,2026-06-02,confirmed
 ART-017,backup,BACKUP-DEMO-12,2026-06-02,ok
 ART-018,operator,unknown,2026-06-02,unverified
 ART-019,session,SESSION-0000,2026-06-02,expired
-ART-020,incident,INCIDENT-DEMO,2026-06-02,unconfirmed
+ART-020,incident,INCIDENT-DEMO,2026-06-02,unconfirmedART-099,documentation,reviewed,2026-12-18
+

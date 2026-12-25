@@ -1,0 +1,31 @@
+{
+    "inventory_id": "INV-2026-029",
+    "environment": "LAB-02",
+    "created": "2026-02-08T08:00:00Z",
+    "last_updated": "2026-12-17T08:14:22Z",
+    "status": "archived",
+    "systems": [
+        {
+            "hostname": "VGS-WEB-02",
+            "domain": "vanguard-sys.com",
+            "type": "web-server",
+            "status": "operational",
+            "owner": "Web Development"
+        },
+        {
+            "hostname": "NXS-APP-01",
+            "domain": "nexus-solutions.io",
+            "type": "application-server",
+            "status": "operational",
+            "owner": "Operations"
+        },
+        {
+            "hostname": "WS-029",
+            "domain": null,
+            "type": "workstation",
+            "status": "archived",
+            "owner": "Infrastructure"
+        }
+    ],
+    "classification": "Fictional CTF training data"
+}

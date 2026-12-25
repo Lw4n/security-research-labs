@@ -1,0 +1,32 @@
+{
+    "lab_id": "LAB-02",
+    "configuration": {
+        "timezone": "UTC",
+        "language": "en",
+        "logging": true,
+        "monitoring": true,
+        "automatic_backup": true,
+        "retention_days": 90
+    },
+    "services": [
+        {
+            "name": "dns-monitor",
+            "port": 53,
+            "status": "active"
+        },
+        {
+            "name": "web-monitor",
+            "port": 8080,
+            "status": "active"
+        },
+        {
+            "name": "audit-service",
+            "port": 9090,
+            "status": "maintenance"
+        }
+    ],
+    "last_backup": "2026-12-17T06:00:00Z",
+    "backup_status": "completed",
+    "administrator": "system-admin",
+    "classification": "Fictional CTF data"
+}

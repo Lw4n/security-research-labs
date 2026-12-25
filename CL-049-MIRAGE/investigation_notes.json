@@ -1,0 +1,40 @@
+{
+    "case_id": "CASE-2026-076",
+    "title": "Historical Activity Review",
+    "opened": "2026-05-17T08:00:00Z",
+    "last_reviewed": "2026-12-17T08:30:00Z",
+    "coordinator": "Lucía Ferrer Cano",
+    "status": "pending_closure",
+    "observations": [
+        {
+            "reference": "OBS-001",
+            "description": "Unusual monitoring activity detected.",
+            "date": "2026-05-17",
+            "result": "approved_test"
+        },
+        {
+            "reference": "OBS-002",
+            "description": "Historical repository references identified.",
+            "date": "2026-06-02",
+            "result": "no_direct_relationship"
+        },
+        {
+            "reference": "OBS-003",
+            "description": "Partial corruption detected in archived audit records.",
+            "date": "2026-12-17",
+            "result": "inconclusive"
+        },
+        {
+            "reference": "OBS-004",
+            "description": "Sample registry reviewed.",
+            "date": "2026-12-17",
+            "result": "harmless"
+        }
+    ],
+    "conclusion": {
+        "confirmed_incident": false,
+        "unresolved_items": 1,
+        "additional_review_required": true
+    },
+    "classification": "Fictional CTF training data"
+}

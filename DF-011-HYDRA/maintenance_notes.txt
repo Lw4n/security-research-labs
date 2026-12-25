@@ -1,5 +1,6 @@
 ﻿INTERNAL MAINTENANCE RECORD
 Project: DF-011-HYDRA
+key_type=sha256_internal
 Classification: INTERNAL
 Status: COMPLETED
 

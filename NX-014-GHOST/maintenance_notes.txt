@@ -5,5 +5,10 @@ Status: COMPLETED
 
 Routine documentation review.
 File structure checked.
+================================================
+legacy_archive=readonly
+cache_sync=disabled
+telemetry=internal_only
+================================================
 Supplementary records retained.
 No operational changes recorded.

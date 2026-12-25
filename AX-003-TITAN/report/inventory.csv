@@ -1,0 +1,6 @@
+evidence_id,filename,date,from,recipient,subject,project,attachment,status,classification
+EML-001,message_001.eml,2026-02-08,infra.audit@example.invalid,marcos.valverde@example.invalid,Repository documentation review,QT-029,none,reviewed,routine
+EML-002,message_002.eml,2026-03-12,daniel.roca@example.invalid,infra.audit@example.invalid,Quarterly maintenance summary,MK-064,maintenance_notes.txt,reviewed,administrative
+EML-003,message_003.eml,2026-05-17,marcos.valverde@example.invalid,lucia.ferrer@example.invalid,Historical project references,QT-029,inventory_old.csv,pending,unverified
+EML-004,message_004.eml,2026-06-02,notifications@example.invalid,operations@example.invalid,Archive completion notification,ZR-053,none,reviewed,automated
+

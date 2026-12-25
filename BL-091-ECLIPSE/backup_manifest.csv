@@ -1,0 +1,13 @@
+backup_id,filename,project,date,size_kb,checksum_status,result
+BKP-001,system_config.json,QT-029,2026-02-08,14,not_verified,archived
+BKP-002,nginx_access.log,QT-029,2026-03-12,82,valid,archived
+BKP-003,router_system.log,NX-014,2026-04-03,45,valid,archived
+BKP-004,email_inventory.csv,MK-064,2026-04-16,12,not_verified,archived
+BKP-005,keyboard_activity.log,QT-029,2026-05-17,28,not_verified,reviewed
+BKP-006,dns_queries.log,NX-014,2026-05-17,8,valid,archived
+BKP-007,sample_registry.txt,QT-029,2026-06-02,16,valid,archived
+BKP-008,maintenance_notes.txt,QT-029,2026-06-02,5,valid,archived
+BKP-009,legacy_parser.py,QT-029,2026-12-17,3,not_verified,deprecated
+BKP-010,audit_history.log,QT-029,2026-12-17,31,partial,recovery_pending
+BKP-011,project_registry.json,MK-064,2026-12-17,9,valid,archived
+BKP-012,final_report.txt,QT-029,2026-12-17,7,valid,archived

@@ -1,0 +1,22 @@
+username,display_name,team,role,status
+pablo.serrano,Pablo Serrano Gil,Web Development,viewer,active
+elena.navarro,Elena Navarro Ruiz,Operations,contributor,active
+carlos.mendez,Carlos Méndez Soto,Security,auditor,active
+irene.castro,Irene Castro León,Communications,viewer,active
+jorge.ramos,Jorge Ramos Vidal,Infrastructure,maintainer,active
+sofia.molina,Sofía Molina Pérez,Web Development,contributor,active
+adrian.torres,Adrián Torres Martín,Operations,viewer,active
+nuria.gomez,Nuria Gómez Díaz,Security,auditor,active
+miguel.ortega,Miguel Ortega Ruiz,Infrastructure,contributor,active
+laura.santos,Laura Santos Vega,Communications,viewer,active
+sergio.ruiz,Sergio Ruiz Campos,Web Development,maintainer,active
+marta.romero,Marta Romero Gil,Operations,contributor,active
+alberto.diaz,Alberto Díaz Moreno,Infrastructure,viewer,disabled
+cristina.vega,Cristina Vega Martín,Security,auditor,active
+raul.moreno,R aúl Moreno Castillo,Web Development,viewer,archived
+operator.demo,Demo Operator,Testing,viewer,disabled
+system.admin,System Administrator,Infrastructure,administrator,active
+backup.service,Backup Service Account,Infrastructure,service,active
+audit.bot,Audit Automation,Security,service,active
+test.user01,Test User 01,Testing,viewer,archived
+test.user02,Test User 02,Testing,contributor,disabled

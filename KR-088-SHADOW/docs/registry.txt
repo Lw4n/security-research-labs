@@ -1,0 +1,19 @@
+Registry: QT-029
+Registry version: 2.4
+Created: 2026-02-08
+Last updated: 2026-12-17
+Total registered accounts: 26
+Active accounts: 21
+Disabled accounts: 3
+Archived accounts: 2
+
+Role distribution:
+viewer: 10
+contributor: 7
+maintainer: 3
+auditor: 3
+administrator: 1
+service: 2
+
+Status: ARCHIVED
+Data classification: FICTIONAL CTF TRAINING DATA

@@ -1,0 +1,87 @@
+============================================================
+AUDIT TRAIL - PARTIAL RECOVERY
+File: audit_history_QT029.log
+Reference: QT-029
+Generated: 2026-12-17
+Status: CORRUPTED / PARTIALLY RECOVERED
+============================================================
+
+2026-12-17T07:30:12Z user=system action=initialize project=QT-029 result=success
+2026-12-17T07:32:44Z user=marcos.valverde action=login project=QT-029 result=success
+2026-12-17T07:34:01Z user=marcos.valverde action=read project=QT-029 result=success
+2026-12-17T07:38:19Z user=daniel.roca action=review project=MK-064 result=success
+2026-12-17T07:41:55Z user=system action=checkpoint project=QT-029 result=success
+
+2026-12-17T07:45:00Z user=marcos.valverde action=read project=QT-029 result=success
+2026-14-17T07:46:00Z user=daniel.roca action=review project=MK-064 result=success
+2026-14-17T08:02:00Z user=marcos.valdivia action=read project=NX-014 result=success
+
+2026-12-17T08:04:11Z user=system action=write project=QT-029 result=success
+2026-12-17T08:05:02Z user=marcos.valverde action=update project=QT-029 result=success
+2026-12-17T08:06:18Z user=daniel.roca action=read project=MK-064 result=success
+2026-12-17T08:08:44Z user=system action=validate project=QT-029 result=success
+2026-12-17T08:11:03Z user=marcos.valverde action=review project=QT-029 result=success
+
+[2026-12-17T08:14:22Z] SYSTEM WARNING: inconsistent timestamp format
+[2026-12-17T08:14:23Z] SYSTEM WARNING: record checksum mismatch
+[2026-12-17T08:14:25Z] SYSTEM WARNING: partial write detected
+
+2026-12-17T08:14:26Z user=system action=checkpoint project=QT-029 result=failed
+2026-12-17T08:14:27Z user=unknown action=unknown project=QT-029 result=partial
+2026-12-17T08:14:28Z user=marcos.valverde action=read project=QT-029 result=unknown
+2026-12-17T08:14:29Z user=???? action=???? project=???? result=corrupted
+2026-12-17T08:14:30Z user=daniel.roca action=review project=MK-064 result=unavailable
+
+<<<<<<<<<<<< DATA INTEGRITY ERROR >>>>>>>>>>>>
+OFFSET: 0001842
+EXPECTED: VALID RECORD
+RECOVERED: 7F 00 ?? ?? 3A XX
+<<<<<<<<<<<< DATA INTEGRITY ERROR >>>>>>>>>>>>
+
+[RECOVERY ATTEMPT 01]
+Timestamp reconstruction: FAILED
+User field reconstruction: PARTIAL
+Project field reconstruction: FAILED
+
+[RECOVERY ATTEMPT 02]
+Record count: 18
+Valid records: 13
+Damaged records: 5
+Recovered records: 2
+
+2026-12-17T08:15:01Z user=system action=recovery project=QT-029 result=partial
+2026-12-17T08:15:04Z user=system action=integrity-check project=QT-029 result=failed
+2026-12-17T08:15:09Z user=system action=export project=QT-029 result=aborted
+
+[CORRUPTED RECORD]
+2026-12-17T08:1? ?? user=marcos.???? action=???? project=NX-014 result=?????
+
+[CORRUPTED RECORD]
+2026-??-17T08:??:??Z user=unknown action=read project=???? result=unknown
+
+[CORRUPTED RECORD]
+???????????????????????????????????????????????
+
+2026-12-17T08:19:44Z user=system action=close project=QT-029 result=partial
+
+============================================================
+FINAL RECOVERY REPORT
+============================================================
+
+Original records detected: 18
+Valid records: 13
+Partially recovered records: 2
+Unrecoverable records: 3
+
+Timestamp anomalies: DETECTED
+Checksum inconsistencies: DETECTED
+Write interruption: DETECTED
+Complete audit reconstruction: FAILED
+
+Final status: CORRUPTED
+Recovery status: PARTIAL
+
+============================================================
+END OF RECOVERED FILE
+============================================================
+

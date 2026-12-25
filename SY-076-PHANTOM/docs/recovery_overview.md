@@ -8,5 +8,7 @@ The project includes:
 - Historical system inventories.
 - Backup integrity observations.
 - Recovery agent activity records.
+- Storage tiering and archival metrics.
+- Configuration drift audit trails.
 
 Some historical records may contain incomplete metadata.
